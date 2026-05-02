@@ -1,0 +1,59 @@
+# Dependencies
+Backend/node_modules/
+Frontend/node_modules/
+node_modules/
+
+# Environment variables
+Backend/.env
+Backend/.env.*
+!Backend/.env.example
+Frontend/.env
+Frontend/recursos
+# Build outputs
+Backend/dist/
+Backend/build/
+Frontend/dist/
+Frontend/.angular/
+
+# Cache
+Backend/.cache/
+Frontend/.angular/cache/
+.sass-cache/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+Backend/npm-debug.log*
+Frontend/npm-debug.log*
+
+# Coverage
+Backend/coverage/
+Frontend/coverage/
+
+# IDE
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Misc
+/connect.lock
+/libpeerconnection.log
+testem.log
+/typings
+
+# Brand resources - large design files not for repo
+Frontend/recursos/

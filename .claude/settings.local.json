@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check Backend/src/models/Order.js)",
+      "Bash(node --check Backend/src/services/order.service.js)",
+      "Bash(node --check Backend/src/models/CheckoutSession.js)",
+      "Bash(node --check Backend/src/services/site-checkout.service.js)",
+      "Bash(node --check /home/david/Floreria_Colon/the-florist/Backend/src/models/Order.js)",
+      "Bash(node --check /home/david/Floreria_Colon/the-florist/Backend/src/services/order.service.js)",
+      "Bash(npm test *)",
+      "Bash(npm --prefix Frontend run build)"
+    ]
+  }
+}

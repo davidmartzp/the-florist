@@ -1,0 +1,16 @@
+{
+  "name": "the-florist-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:backend": "npm --prefix Backend run dev",
+    "dev:frontend": "npm --prefix Frontend run start -- --host 0.0.0.0",
+    "start": "npm --prefix Backend run start",
+    "build": "npm --prefix Frontend run build",
+    "test": "npm --prefix Backend test && find Backend/src -name '*.js' -print0 | xargs -0 -n1 node --check && npm --prefix Frontend run build",
+    "db:init": "npm --prefix Backend run db:init",
+    "db:seed": "npm --prefix Backend run db:seed",
+    "db:reset": "npm run db:init && npm run db:seed"
+  }
+}
